@@ -1,0 +1,115 @@
+{
+  "dataset": "UCI Car Evaluation",
+  "records": 1728,
+  "features": [
+    "buying",
+    "maint",
+    "doors",
+    "persons",
+    "lug_boot",
+    "safety"
+  ],
+  "classes": [
+    "unacc",
+    "acc",
+    "good",
+    "vgood"
+  ],
+  "class_counts": {
+    "unacc": 1210,
+    "acc": 384,
+    "vgood": 65,
+    "good": 69
+  },
+  "folds": 10,
+  "seed": 42,
+  "evaluation": "one-pass stratified k-fold out-of-fold predictions",
+  "algorithms": {
+    "ID3-derived rules": {
+      "out_of_fold_accuracy": 0.9259259259259259,
+      "out_of_fold_macro_f1": 0.8410406157616361,
+      "out_of_fold_macro_recall": 0.8385199106928973,
+      "per_class_recall": {
+        "unacc": 0.968595041322314,
+        "acc": 0.8463541666666666,
+        "good": 0.7391304347826086,
+        "vgood": 0.8
+      },
+      "confusion_matrix": [
+        [
+          1172,
+          35,
+          3,
+          0
+        ],
+        [
+          45,
+          325,
+          8,
+          6
+        ],
+        [
+          2,
+          8,
+          51,
+          8
+        ],
+        [
+          0,
+          8,
+          5,
+          52
+        ]
+      ],
+      "fold_accuracy_mean": 0.9259884907566145,
+      "fold_accuracy_sd": 0.022535908710017462,
+      "fold_macro_f1_mean": 0.8388695996189938,
+      "fold_macro_f1_sd": 0.05126724213093996,
+      "mean_rules_per_fold": 268.0,
+      "mean_conditions_per_rule": 5.463078139192727
+    },
+    "Sequential covering": {
+      "out_of_fold_accuracy": 0.9178240740740741,
+      "out_of_fold_macro_f1": 0.7865225913933414,
+      "out_of_fold_macro_recall": 0.7416223881314667,
+      "per_class_recall": {
+        "unacc": 0.9950413223140496,
+        "acc": 0.7890625,
+        "good": 0.5362318840579711,
+        "vgood": 0.6461538461538462
+      },
+      "confusion_matrix": [
+        [
+          1204,
+          6,
+          0,
+          0
+        ],
+        [
+          65,
+          303,
+          8,
+          8
+        ],
+        [
+          11,
+          14,
+          37,
+          7
+        ],
+        [
+          20,
+          2,
+          1,
+          42
+        ]
+      ],
+      "fold_accuracy_mean": 0.9178791246169931,
+      "fold_accuracy_sd": 0.017382316759652877,
+      "fold_macro_f1_mean": 0.7797841844455538,
+      "fold_macro_f1_sd": 0.05940788535313192,
+      "mean_rules_per_fold": 159.1,
+      "mean_conditions_per_rule": 5.0114116020971515
+    }
+  }
+}

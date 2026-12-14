@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Car Evaluation: stratified 10-fold experiment",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/experiment.py",
+      "console": "integratedTerminal",
+      "args": [
+        "--data",
+        "${workspaceFolder}/car.data",
+        "--folds",
+        "10",
+        "--seed",
+        "42",
+        "--output-dir",
+        "${workspaceFolder}/results"
+      ]
+    }
+  ]
+}

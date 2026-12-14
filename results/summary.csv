@@ -1,0 +1,3 @@
+algorithm,OOF accuracy,OOF macro-F1,mean rules/fold,mean conditions/rule
+ID3-derived rules,0.9259259259259259,0.8410406157616361,268.0,5.463078139192727
+Sequential covering,0.9178240740740741,0.7865225913933414,159.1,5.0114116020971515
